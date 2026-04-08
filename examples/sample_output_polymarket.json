@@ -1,0 +1,97 @@
+{
+  "pipeline_run": "2025-04-08T14:32:00Z",
+  "platform": "polymarket",
+  "traders_discovered": 10,
+  "traders": [
+    {
+      "address": "0xABCDEF1234567890abcdef1234567890ABCDEF12",
+      "platform": "polymarket",
+      "win_rate": 0.68,
+      "roi": 0.42,
+      "trade_count": 147,
+      "score": 0.72,
+      "primary_niche": "Politics",
+      "all_niches": ["Politics", "Finance"],
+      "niche_confidence": 0.81,
+      "recommendation": "strong_buy",
+      "sample_markets": [
+        "Will Trump win the 2024 US Presidential Election?",
+        "Will Senate remain Democratic in 2025?",
+        "Will Fed cut rates in December 2025?"
+      ],
+      "last_evaluated": 1744120320.0
+    },
+    {
+      "address": "0x1234567890ABCDEFabcdef1234567890ABCDEF34",
+      "platform": "polymarket",
+      "win_rate": 0.62,
+      "roi": 0.28,
+      "trade_count": 93,
+      "score": 0.63,
+      "primary_niche": "NBA",
+      "all_niches": ["NBA", "Sports"],
+      "niche_confidence": 0.74,
+      "recommendation": "buy",
+      "sample_markets": [
+        "Celtics to win NBA Finals 2025?",
+        "LeBron James MVP 2025?",
+        "Will NBA expand to 32 teams by 2027?"
+      ],
+      "last_evaluated": 1744120320.0
+    },
+    {
+      "address": "0xDEADBEEFDEADBEEFdeadbeefDEADBEEFDEADBEEF",
+      "platform": "polymarket",
+      "win_rate": 0.58,
+      "roi": 0.15,
+      "trade_count": 214,
+      "score": 0.55,
+      "primary_niche": "Crypto",
+      "all_niches": ["Crypto", "Technology"],
+      "niche_confidence": 0.88,
+      "recommendation": "hold",
+      "sample_markets": [
+        "Bitcoin above $100k by end of 2025?",
+        "Ethereum ETF approved Q3 2025?",
+        "Will Solana flip Ethereum by market cap?"
+      ],
+      "last_evaluated": 1744120320.0
+    },
+    {
+      "address": "0xCAFEBABECAFEBABEcafebabCAFEBABECAFEBABE1",
+      "platform": "polymarket",
+      "win_rate": 0.71,
+      "roi": 0.55,
+      "trade_count": 38,
+      "score": 0.74,
+      "primary_niche": "Weather",
+      "all_niches": ["Weather"],
+      "niche_confidence": 0.92,
+      "recommendation": "strong_buy",
+      "sample_markets": [
+        "Major hurricane hits Florida in 2025?",
+        "Above-average Atlantic hurricane season 2025?",
+        "Tornado outbreak in Midwest June 2025?"
+      ],
+      "last_evaluated": 1744120320.0
+    },
+    {
+      "address": "0xFEEDFACEFEEDFACEfeedfaceFEEDFACEFEEDFACE",
+      "platform": "polymarket",
+      "win_rate": 0.55,
+      "roi": 0.08,
+      "trade_count": 312,
+      "score": 0.51,
+      "primary_niche": "Finance",
+      "all_niches": ["Finance", "Economics"],
+      "niche_confidence": 0.67,
+      "recommendation": "hold",
+      "sample_markets": [
+        "US recession in 2025?",
+        "CPI below 3% by Q4 2025?",
+        "S&P 500 above 6000 by December?"
+      ],
+      "last_evaluated": 1744120320.0
+    }
+  ]
+}

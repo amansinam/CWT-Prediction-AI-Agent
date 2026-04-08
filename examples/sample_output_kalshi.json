@@ -1,0 +1,74 @@
+{
+  "pipeline_run": "2025-04-08T14:32:00Z",
+  "platform": "kalshi",
+  "traders_discovered": 8,
+  "traders": [
+    {
+      "trader_id": "kalshi_trader_alpha_001",
+      "platform": "kalshi",
+      "estimated_volume": 48500.0,
+      "active_niches": ["Politics", "Finance"],
+      "score": 0.78,
+      "primary_niche": "Politics",
+      "all_niches": ["Politics", "Finance"],
+      "niche_confidence": 0.85,
+      "recommendation": "strong_buy",
+      "top_markets": [
+        {"ticker": "KXPRES-25IMP-TRUMP", "niche": "Politics", "yes_price": 8},
+        {"ticker": "KXFED-25DEC-CUT", "niche": "Finance", "yes_price": 71},
+        {"ticker": "KXSEN-26-DEM", "niche": "Politics", "yes_price": 44}
+      ],
+      "last_evaluated": 1744120320.0
+    },
+    {
+      "trader_id": "kalshi_trader_beta_002",
+      "platform": "kalshi",
+      "estimated_volume": 32100.0,
+      "active_niches": ["NBA", "NFL"],
+      "score": 0.69,
+      "primary_niche": "NBA",
+      "all_niches": ["NBA", "NFL"],
+      "niche_confidence": 0.79,
+      "recommendation": "buy",
+      "top_markets": [
+        {"ticker": "KXNBA-25FINAL-CLE", "niche": "NBA", "yes_price": 42},
+        {"ticker": "KXNFL-26SB-KC", "niche": "NFL", "yes_price": 28},
+        {"ticker": "KXNBA-25MVP-EMBI", "niche": "NBA", "yes_price": 55}
+      ],
+      "last_evaluated": 1744120320.0
+    },
+    {
+      "trader_id": "kalshi_trader_gamma_003",
+      "platform": "kalshi",
+      "estimated_volume": 21800.0,
+      "active_niches": ["Crypto", "Finance"],
+      "score": 0.61,
+      "primary_niche": "Crypto",
+      "all_niches": ["Crypto", "Finance"],
+      "niche_confidence": 0.72,
+      "recommendation": "buy",
+      "top_markets": [
+        {"ticker": "KXBTC-25DEC-B100000", "niche": "Crypto", "yes_price": 55},
+        {"ticker": "KXETH-25DEC-B5000", "niche": "Crypto", "yes_price": 41},
+        {"ticker": "KXINX-25DEC-B5000", "niche": "Finance", "yes_price": 63}
+      ],
+      "last_evaluated": 1744120320.0
+    },
+    {
+      "trader_id": "kalshi_trader_delta_004",
+      "platform": "kalshi",
+      "estimated_volume": 14200.0,
+      "active_niches": ["Weather"],
+      "score": 0.56,
+      "primary_niche": "Weather",
+      "all_niches": ["Weather"],
+      "niche_confidence": 0.93,
+      "recommendation": "hold",
+      "top_markets": [
+        {"ticker": "KXHUR-25A-LAND", "niche": "Weather", "yes_price": 38},
+        {"ticker": "KXWX-25JUL-HEAT", "niche": "Weather", "yes_price": 72}
+      ],
+      "last_evaluated": 1744120320.0
+    }
+  ]
+}
